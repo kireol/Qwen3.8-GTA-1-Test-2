@@ -11,3 +11,5 @@ node_modules/
 
 # vendored three.js r128 for the headless harness (fetch from the cdnjs URL in src/index.html)
 tests/harness/three128.js
+tmp/
+.qwen/skill-curator.json
